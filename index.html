@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2f6f3">
+  <meta name="description" content="Privacy policy for Gahez | جاهز.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='18' fill='%23e8f2ed'/%3E%3Cpath d='M24 29v-6a8 8 0 0 1 16 0v6' fill='none' stroke='%2319372f' stroke-width='4'/%3E%3Crect x='15' y='27' width='34' height='28' rx='9' fill='%2324765f'/%3E%3C/svg%3E">
+  <title>سياسة الخصوصية | Gahez | جاهز</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f2f6f3;
+      --surface: #fff;
+      --surface-quiet: #e8f2ed;
+      --ink: #19372f;
+      --muted: #536d62;
+      --line: #cadbd1;
+      --green: #24765f;
+      --green-dark: #185b49;
+      --gold: #d6a64d;
+      --focus: #ad6e12;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        color-scheme: dark;
+        --paper: #111a17;
+        --surface: #1c2823;
+        --surface-quiet: #263831;
+        --ink: #edf5f0;
+        --muted: #b0c0b7;
+        --line: #37473f;
+        --green: #81c3a5;
+        --green-dark: #a1d9bd;
+        --gold: #f0c56c;
+        --focus: #f0c56c;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { background: var(--paper); scroll-behavior: smooth; }
+    body { margin: 0; color: var(--ink); background: var(--paper); font-family: Inter, "Noto Sans Arabic", "Segoe UI", Tahoma, Arial, sans-serif; font-size: 16px; line-height: 1.8; }
+    a { color: var(--green-dark); text-underline-offset: 4px; }
+    a:focus-visible, button:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+    .masthead { display: flex; align-items: center; justify-content: space-between; gap: 20px; width: min(1120px, 100% - 40px); min-height: 94px; margin-inline: auto; border-bottom: 1px solid var(--line); }
+    .brand { display: inline-flex; align-items: center; gap: 12px; color: var(--ink); text-decoration: none; }
+    .brand-mark { width: 54px; height: 54px; flex: 0 0 54px; }
+    .brand-name { display: block; font-size: 18px; font-weight: 800; line-height: 1.25; }
+    .brand-note { display: block; margin-top: 3px; color: var(--muted); font-size: 12px; line-height: 1.4; }
+    .language-switch { display: flex; align-items: center; gap: 4px; padding: 4px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); }
+    .language-switch button { min-width: 62px; min-height: 40px; padding: 6px 12px; border: 0; border-radius: 999px; color: var(--muted); background: transparent; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
+    .language-switch button[aria-pressed="true"] { color: #fff; background: var(--green); }
+    .layout { display: grid; grid-template-columns: minmax(0, 1fr) 270px; align-items: start; gap: clamp(28px, 6vw, 76px); width: min(1120px, 100% - 40px); margin: 0 auto; padding: 62px 0 76px; }
+    .policy { min-width: 0; }
+    .intro { padding-bottom: 28px; border-bottom: 1px solid var(--line); }
+    .updated { margin: 0 0 10px; color: var(--muted); font-size: 13px; font-weight: 700; }
+    h1 { max-width: 780px; margin: 0; font-size: clamp(36px, 6vw, 62px); line-height: 1.12; letter-spacing: -.045em; }
+    .lede { max-width: 720px; margin: 18px 0 0; color: var(--muted); font-size: 18px; line-height: 1.75; }
+    .policy-section { padding: 28px 0; border-bottom: 1px solid var(--line); }
+    h2 { margin: 0 0 11px; font-size: 21px; line-height: 1.4; }
+    p { margin: 0 0 12px; }
+    p:last-child { margin-bottom: 0; }
+    ul { margin: 10px 0 0; padding-inline-start: 22px; }
+    li { margin-block: 6px; padding-inline-start: 4px; }
+    li::marker { color: var(--green); }
+    .summary { position: sticky; top: 22px; padding-top: 7px; }
+    .summary-kicker { margin: 0 0 16px; color: var(--green-dark); font-size: 13px; font-weight: 800; }
+    .summary p { margin: 0; padding: 15px 0; border-top: 1px solid var(--line); font-size: 14px; line-height: 1.65; }
+    .summary strong { display: block; margin-bottom: 4px; color: var(--ink); font-size: 15px; }
+    .summary .contact { overflow-wrap: anywhere; }
+    .closing { padding-top: 27px; color: var(--muted); font-size: 14px; }
+    .site-foot { display: flex; justify-content: space-between; gap: 14px; width: min(1120px, 100% - 40px); margin: 0 auto; padding: 20px 0 max(28px, env(safe-area-inset-bottom)); border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+    [hidden] { display: none !important; }
+    @media (max-width: 760px) {
+      .masthead { width: min(100% - 28px, 600px); min-height: 78px; }
+      .brand-mark { width: 46px; height: 46px; flex-basis: 46px; }
+      .brand-name { font-size: 16px; }
+      .language-switch button { min-width: 52px; padding-inline: 9px; }
+      .layout { display: flex; flex-direction: column; gap: 32px; width: min(100% - 28px, 600px); padding: 40px 0 54px; }
+      .policy { order: 0; }
+      .summary { position: static; order: 1; width: 100%; padding: 18px 18px 8px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); }
+      h1 { font-size: clamp(34px, 10vw, 48px); }
+      .lede { font-size: 16px; }
+      .site-foot { width: min(100% - 28px, 600px); flex-direction: column; gap: 3px; }
+    }
+    @media (max-width: 360px) {
+      .masthead, .site-foot { width: calc(100% - 24px); }
+      .brand { gap: 8px; }
+      .brand-mark { width: 40px; height: 40px; flex-basis: 40px; }
+      .brand-name { font-size: 14px; }
+      .language-switch button { min-width: 45px; min-height: 38px; padding-inline: 7px; font-size: 13px; }
+      .layout { width: calc(100% - 28px); padding-top: 32px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    @media print {
+      :root { color-scheme: light; --paper: #fff; --surface: #fff; --ink: #111; --muted: #333; --line: #bbb; }
+      .language-switch { display: none; }
+      .layout { display: block; padding-top: 26px; }
+      .summary { position: static; margin-top: 28px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="brand">
+      <svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" aria-hidden="true">
+        <rect x="3" y="3" width="122" height="122" rx="38" fill="#E8F2ED"/>
+        <path d="M43 48v-9a21 21 0 0 1 42 0v9" stroke="#19372F" stroke-linecap="round" stroke-width="9"/>
+        <rect x="22" y="45" width="84" height="65" rx="23" fill="#24765F"/>
+        <path d="M35 58h58v29a12 12 0 0 1-12 12H47a12 12 0 0 1-12-12V58Z" fill="#81C3A5"/>
+        <path d="M48 68h32" stroke="#19372F" stroke-linecap="round" stroke-width="7"/>
+        <circle cx="92" cy="35" r="7" fill="#D6A64D"/>
+      </svg>
+      <span><strong class="brand-name">Gahez | جاهز</strong><small class="brand-note" data-ar>سياسة الخصوصية</small><small class="brand-note" data-en hidden>Privacy policy</small></span>
+    </div>
+    <div class="language-switch" role="group" aria-label="Policy language">
+      <button type="button" data-language="ar" aria-pressed="true">العربية</button>
+      <button type="button" data-language="en" aria-pressed="false">English</button>
+    </div>
+  </header>
+  <main class="layout">
+    <article class="policy">
+      <div data-policy-language="ar" lang="ar">
+        <section class="intro">
+          <p class="updated">آخر تحديث: ٢٦ نوفمبر ٢٠٢٦</p>
+          <h1>سياسة الخصوصية</h1>
+          <p class="lede">توضح هذه السياسة كيف يتعامل تطبيق Gahez | جاهز مع البيانات التي تدخلها أثناء إعداد قوائمك.</p>
+        </section>
+        <section class="policy-section">
+          <h2>البيانات التي يحفظها التطبيق</h2>
+          <p>يحفظ التطبيق على جهازك فقط المعلومات التي تحتاجها لتشغيل قوائم التجهيز:</p>
+          <ul>
+            <li>أسماء القوائم والأغراض التي تضيفها، وحالة إكمال كل غرض.</li>
+            <li>اختيارك للغة والمظهر الفاتح أو الداكن.</li>
+          </ul>
+          <p>لا يتطلب التطبيق إنشاء حساب، ولا يطلب الاسم أو البريد أو رقم الهاتف أو الموقع أو جهات الاتصال أو الصور أو التسجيلات الصوتية.</p>
+        </section>
+        <section class="policy-section">
+          <h2>مكان الاستخدام والتخزين</h2>
+          <p>تُعالج بيانات القوائم والإعدادات محليًا على جهازك. يستخدم تطبيق Android مساحة التفضيلات الخاصة بالتطبيق عبر Android SharedPreferences. لا يرسل التطبيق هذه البيانات إلى خوادم المطوّر، ولا يزامنها عبر الإنترنت.</p>
+          <p>تتضمن نسخة Android صلاحية الإنترنت اللازمة لبيئة WebView، لكن النسخة الحالية لا تستخدمها لإرسال بيانات القوائم. لا يتضمن التطبيق الحالي أدوات إعلانات أو تحليلات.</p>
+        </section>
+        <section class="policy-section">
+          <h2>المشاركة مع أطراف أخرى</h2>
+          <p>لا يشارك التطبيق أسماء القوائم أو الأغراض أو حالة التجهيز مع المطوّر أو شركات الإعلانات أو مزوّدي التحليلات أو أي طرف آخر؛ إذ لا تُرسل هذه البيانات من الجهاز في النسخة الحالية.</p>
+        </section>
+        <section class="policy-section">
+          <h2>الاحتفاظ بالبيانات وحذفها</h2>
+          <p>تبقى بيانات القوائم والتفضيلات في مساحة التطبيق على جهازك حتى تحذفها أو تمسح بيانات التطبيق من إعدادات Android أو تزيل التطبيق. يمكنك حذف القوائم من داخل التطبيق، كل قائمة على حدة. يزيل Android بيانات Preferences عند إلغاء تثبيت التطبيق.</p>
+        </section>
+        <section class="policy-section">
+          <h2>الأمان وخصوصية الأطفال</h2>
+          <p>لا تُرسل بيانات القوائم خارج جهازك، لكن التطبيق ليس خزنة لحفظ كلمات المرور أو أرقام الدفع أو المعلومات شديدة الحساسية. لا يجمع التطبيق بيانات شخصية من الأطفال أو غيرهم عبر الإنترنت.</p>
+        </section>
+        <section class="policy-section">
+          <h2>التغييرات والتواصل</h2>
+          <p>إذا تغيّرت طريقة عمل التطبيق أو البيانات التي يستخدمها، فسنحدّث هذه الصفحة وتاريخ آخر تحديث.</p>
+          <p>لأي سؤال عن الخصوصية، راسل المطوّر Abdo Saleh على <a href="mailto:abdelrahmanfrontend186@gmail.com">abdelrahmanfrontend186@gmail.com</a>.</p>
+        </section>
+        <p class="closing">اسم التطبيق على Google Play: Gahez | جاهز</p>
+      </div>
+      <div data-policy-language="en" lang="en" hidden>
+        <section class="intro">
+          <p class="updated">Last updated: November 26, 2026</p>
+          <h1>Privacy policy</h1>
+          <p class="lede">This policy explains how Gahez | جاهز handles information you enter while preparing your lists.</p>
+        </section>
+        <section class="policy-section">
+          <h2>Information saved by the app</h2>
+          <p>The app saves only the information needed to run your packing lists on your device:</p>
+          <ul>
+            <li>List names and item names you add, plus each item's completion status.</li>
+            <li>Your language and light or dark appearance preference.</li>
+          </ul>
+          <p>The app does not require an account and does not ask for your name, email, phone number, location, contacts, photos, or audio recordings.</p>
+        </section>
+        <section class="policy-section">
+          <h2>How and where data is stored</h2>
+          <p>List and preference data is processed locally on your device. The Android app uses the app's Preferences storage through Android SharedPreferences. The app does not send this data to the developer's servers or sync it over the internet.</p>
+          <p>The Android build includes the Internet permission required by its WebView runtime, but the current app does not use it to send list data. The current app includes no advertising or analytics tools.</p>
+        </section>
+        <section class="policy-section">
+          <h2>Sharing with others</h2>
+          <p>The app does not share list names, item names, or packing status with the developer, advertising companies, analytics providers, or other parties. The current version does not transmit this data off your device.</p>
+        </section>
+        <section class="policy-section">
+          <h2>Retention and deletion</h2>
+          <p>List and preference data stays in the app's storage on your device until you delete it, clear the app's data in Android settings, or uninstall the app. You can delete lists in the app, one at a time. Android removes the Preferences data when the app is uninstalled.</p>
+        </section>
+        <section class="policy-section">
+          <h2>Security and children's privacy</h2>
+          <p>List data is not sent off your device, but this app is not a vault for passwords, payment numbers, or highly sensitive information. The app does not collect personal information from children or other users over the internet.</p>
+        </section>
+        <section class="policy-section">
+          <h2>Changes and contact</h2>
+          <p>If the app's data practices change, this page and its update date will be revised.</p>
+          <p>For privacy questions, contact the developer, Abdo Saleh, at <a href="mailto:abdelrahmanfrontend186@gmail.com">abdelrahmanfrontend186@gmail.com</a>.</p>
+        </section>
+        <p class="closing">Google Play app name: Gahez | جاهز</p>
+      </div>
+    </article>
+    <aside class="summary">
+      <div data-ar>
+        <p class="summary-kicker">بشكل مختصر</p>
+        <p><strong>على جهازك</strong>تُحفظ قوائمك وإعداداتك محليًا.</p>
+        <p><strong>لا حسابات</strong>لا تحتاج إلى إنشاء حساب لاستخدام التطبيق.</p>
+        <p><strong>لا مشاركة</strong>لا نرسل بيانات القوائم إلى خوادم أو أطراف أخرى.</p>
+        <p class="contact"><strong>التواصل</strong><a href="mailto:abdelrahmanfrontend186@gmail.com">abdelrahmanfrontend186@gmail.com</a></p>
+      </div>
+      <div data-en hidden>
+        <p class="summary-kicker">At a glance</p>
+        <p><strong>On your device</strong>Lists and settings are saved locally.</p>
+        <p><strong>No accounts</strong>No account is needed to use the app.</p>
+        <p><strong>No sharing</strong>We do not send list data to servers or other parties.</p>
+        <p class="contact"><strong>Contact</strong><a href="mailto:abdelrahmanfrontend186@gmail.com">abdelrahmanfrontend186@gmail.com</a></p>
+      </div>
+    </aside>
+  </main>
+  <footer class="site-foot">
+    <span data-ar>Gahez | جاهز · سياسة الخصوصية</span>
+    <span data-en hidden>Gahez | جاهز · Privacy policy</span>
+    <span>abdelrahmanfrontend186@gmail.com</span>
+  </footer>
+  <script>
+    const languageButtons = document.querySelectorAll('[data-language]');
+    function setLanguage(language) {
+      const isArabic = language === 'ar';
+      document.documentElement.lang = language;
+      document.documentElement.dir = isArabic ? 'rtl' : 'ltr';
+      document.title = isArabic ? 'سياسة الخصوصية | Gahez | جاهز' : 'Privacy policy | Gahez | جاهز';
+      document.querySelectorAll('[data-policy-language]').forEach(section => { section.hidden = section.dataset.policyLanguage !== language; });
+      document.querySelectorAll('[data-ar]').forEach(element => { element.hidden = !isArabic; });
+      document.querySelectorAll('[data-en]').forEach(element => { element.hidden = isArabic; });
+      languageButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.language === language)));
+    }
+    languageButtons.forEach(button => button.addEventListener('click', () => setLanguage(button.dataset.language)));
+  </script>
+</body>
+</html>
